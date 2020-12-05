@@ -5,3 +5,5 @@ Permite **sumar** dos números:
 3. Pulsa sobre el botón "sumar".
 
 El resultado aparecerá en la esquina inferior.
+
+[Home] (https://github.com/MiguelMartinezGonzalez/Calculadora/wiki)
