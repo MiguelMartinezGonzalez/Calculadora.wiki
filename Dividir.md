@@ -5,3 +5,5 @@ Permite **dividir** dos números:
 3. Pulsa sobre el botón "dividir".
 
 El resultado aparecerá en la esquina inferior.
+
+[Home](https://github.com/MiguelMartinezGonzalez/Calculadora/wiki)
